@@ -1,0 +1,9 @@
+fixed EV data generation summary
+baseMVA=10.0
+Pn_pu=0.00800000, Pn_MW=0.080000
+nearest_FCS_counts=[13, 13, 12, 12]
+preference_group_counts={'distance_sensitive': np.int64(7), 'mixed': np.int64(20), 'price_sensitive': np.int64(15), 'time_sensitive': np.int64(8)}
+uncontrollable_EV_ids=[1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 27, 31, 43, 44]
+uncontrollable_group_counts={'distance_sensitive': 3, 'mixed': 6, 'price_sensitive': 8, 'time_sensitive': 3}
+uncontrollable_nearest_FCS_counts=[5, 5, 5, 5]
+delta_n_min_max=0.2500,0.9000

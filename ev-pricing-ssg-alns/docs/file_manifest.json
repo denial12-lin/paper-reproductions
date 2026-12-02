@@ -1,0 +1,417 @@
+{
+  "copied_files": [
+    {
+      "source": "ssg.py",
+      "export": "run_ssg.py",
+      "kind": "python",
+      "source_sha256": "2d3d8bd90e0ff8ba2895de7b494aeb07aa360a24e8e8f3adcb481e3975ef6de0",
+      "export_sha256": "3c0792b500a4998896e86f5327ed1ccf8f5ff3240eff566996885c3537a1fc4f",
+      "import_changes": [
+        {
+          "before": "from MP import ",
+          "after": "from models.mp import ",
+          "count": 1
+        },
+        {
+          "before": "from SP import ",
+          "after": "from models.sp import ",
+          "count": 1
+        },
+        {
+          "before": "from 实验配置 import ",
+          "after": "from config import ",
+          "count": 1
+        }
+      ],
+      "non_import_syntax_unchanged": true
+    },
+    {
+      "source": "alns_in_SP.py",
+      "export": "run_alns.py",
+      "kind": "python",
+      "source_sha256": "fad9be820a6afb2f7b032324bab10924eeb42788c2fd8fc490ccb0063f63c01e",
+      "export_sha256": "addb5ca4d183f8c2e04dde5150de59bc59a79f269901988ed5b388cdcebf0f53",
+      "import_changes": [
+        {
+          "before": "from MP import ",
+          "after": "from models.mp import ",
+          "count": 1
+        },
+        {
+          "before": "from 实验配置 import ",
+          "after": "from config import ",
+          "count": 1
+        }
+      ],
+      "non_import_syntax_unchanged": true
+    },
+    {
+      "source": "生成固定EV数据.py",
+      "export": "generate_data.py",
+      "kind": "python",
+      "source_sha256": "5e9e9a69b0c78e2b26c0f81f5ff0344ecc4595794e0526f93d4caa6958ad4537",
+      "export_sha256": "e355c5994137110373d7df9bbec89372179bc8508cfd894c8f1f75c73759a386",
+      "import_changes": [
+        {
+          "before": "from 实验配置 import BASE_DIR, DATA_DIR, DATA_PATH",
+          "after": "from config import RAW_DATA_DIR as BASE_DIR, DATA_DIR, DATA_PATH",
+          "count": 1
+        }
+      ],
+      "non_import_syntax_unchanged": true
+    },
+    {
+      "source": "MP.py",
+      "export": "models/mp.py",
+      "kind": "python",
+      "source_sha256": "efb4c7ea556d04568c195e4f65228b22fd8ebdd5bae360925e20c656863c4c06",
+      "export_sha256": "71c27d03edbafbb9b9a8db25ac69ecedd90240f39282fdb7db6f372a39912987",
+      "import_changes": [
+        {
+          "before": "from 实验配置 import ",
+          "after": "from config import ",
+          "count": 1
+        }
+      ],
+      "non_import_syntax_unchanged": true
+    },
+    {
+      "source": "SP.py",
+      "export": "models/sp.py",
+      "kind": "python",
+      "source_sha256": "05ee2ce019015e2a56e234ce2f5e7e4f8447cfd90e466fc0ee75627983fba02c",
+      "export_sha256": "570a9694b45bb4807eb984b3379611ccb8abeaa962dab3942ffc69216aa19a9a",
+      "import_changes": [
+        {
+          "before": "from 实验配置 import ",
+          "after": "from config import ",
+          "count": 1
+        }
+      ],
+      "non_import_syntax_unchanged": true
+    },
+    {
+      "source": "重画Fig5_Fig8.py",
+      "export": "scripts/plot_fig5_fig8.py",
+      "kind": "python",
+      "source_sha256": "d1c4d3bde49b511e1135eb42ce5777126d5aa3571c3445f576b172c3519a277a",
+      "export_sha256": "ffef9af05a64508fac083549e2c116756b5351de94d7c346e949adbf16850809",
+      "import_changes": [
+        {
+          "before": "from 实验配置 import ",
+          "after": "from config import ",
+          "count": 1
+        }
+      ],
+      "non_import_syntax_unchanged": true
+    },
+    {
+      "source": "alns/__init__.py",
+      "export": "alns/__init__.py",
+      "kind": "python",
+      "source_sha256": "d1985df4d9650ceede94ea4b6b49c8cb154672d5120fc304eb6078a98ad91d9d",
+      "export_sha256": "d1985df4d9650ceede94ea4b6b49c8cb154672d5120fc304eb6078a98ad91d9d",
+      "import_changes": [],
+      "non_import_syntax_unchanged": true
+    },
+    {
+      "source": "alns/adaptive.py",
+      "export": "alns/adaptive.py",
+      "kind": "python",
+      "source_sha256": "4dec121784890624b354476a35867fffaf63c2064e414e6753f6d1d4a03f4b12",
+      "export_sha256": "4dec121784890624b354476a35867fffaf63c2064e414e6753f6d1d4a03f4b12",
+      "import_changes": [],
+      "non_import_syntax_unchanged": true
+    },
+    {
+      "source": "alns/chromosome.py",
+      "export": "alns/chromosome.py",
+      "kind": "python",
+      "source_sha256": "313a7ebdf6bc45ef44cf94116a001cb1016cd1acbe18f50ed4831a58bb1d90fe",
+      "export_sha256": "313a7ebdf6bc45ef44cf94116a001cb1016cd1acbe18f50ed4831a58bb1d90fe",
+      "import_changes": [],
+      "non_import_syntax_unchanged": true
+    },
+    {
+      "source": "alns/destroy.py",
+      "export": "alns/destroy.py",
+      "kind": "python",
+      "source_sha256": "391b5823890e8efb2630c0007e324f9a314e61075237891d7719d146f654aafc",
+      "export_sha256": "391b5823890e8efb2630c0007e324f9a314e61075237891d7719d146f654aafc",
+      "import_changes": [],
+      "non_import_syntax_unchanged": true
+    },
+    {
+      "source": "alns/evaluator.py",
+      "export": "alns/evaluator.py",
+      "kind": "python",
+      "source_sha256": "f6d2d81ed802ff363342762162bf0c28dea7558c3a937b2bc167e12d8ffeb677",
+      "export_sha256": "97a4970f4de093e91d395c8cbd0877c5fac592aae81779e67ae99b2764ebea15",
+      "import_changes": [
+        {
+          "before": "from SP import ",
+          "after": "from models.sp import ",
+          "count": 1
+        }
+      ],
+      "non_import_syntax_unchanged": true
+    },
+    {
+      "source": "alns/repair.py",
+      "export": "alns/repair.py",
+      "kind": "python",
+      "source_sha256": "1d1ecf9456e52f40bc8e010ac862e2b0fcc72f3368fe4557ce66ae72a71bd6a6",
+      "export_sha256": "1d1ecf9456e52f40bc8e010ac862e2b0fcc72f3368fe4557ce66ae72a71bd6a6",
+      "import_changes": [],
+      "non_import_syntax_unchanged": true
+    },
+    {
+      "source": "alns/solver.py",
+      "export": "alns/solver.py",
+      "kind": "python",
+      "source_sha256": "4c3e17ecf16b61183313591dea18eaaf677a5af039338493e3c2df7d9d4397e1",
+      "export_sha256": "759221d60cef913b52af67c10ca2480a3066cfe964297c1b838cc941f9be318c",
+      "import_changes": [
+        {
+          "before": "from SP import ",
+          "after": "from models.sp import ",
+          "count": 1
+        }
+      ],
+      "non_import_syntax_unchanged": true
+    },
+    {
+      "source": "alns/types.py",
+      "export": "alns/types.py",
+      "kind": "python",
+      "source_sha256": "2a8a900ab5302e940ab35c0ab7f52a4c9f9c653597d2150ca642ced74b83e62a",
+      "export_sha256": "2a8a900ab5302e940ab35c0ab7f52a4c9f9c653597d2150ca642ced74b83e62a",
+      "import_changes": [],
+      "non_import_syntax_unchanged": true
+    },
+    {
+      "source": "case69.m",
+      "export": "data/raw/case69.m",
+      "kind": "asset",
+      "source_sha256": "7bbdc8c39394eb6c924a64cad49d528bc8e99061823eb0f4a42b22da5c146a2c",
+      "export_sha256": "7bbdc8c39394eb6c924a64cad49d528bc8e99061823eb0f4a42b22da5c146a2c",
+      "byte_identical": true
+    },
+    {
+      "source": "case69_arrays.npz",
+      "export": "data/raw/case69_arrays.npz",
+      "kind": "asset",
+      "source_sha256": "664126a8ef829577d1848a7e4f546e13cb659dc20daad7ca98b095b4a578b1a8",
+      "export_sha256": "664126a8ef829577d1848a7e4f546e13cb659dc20daad7ca98b095b4a578b1a8",
+      "byte_identical": true
+    },
+    {
+      "source": "ALNS算法设计.md",
+      "export": "docs/alns.md",
+      "kind": "asset",
+      "source_sha256": "deb0d95521b1676016391baa5a9dd46bc1f4dde272b62f662b57213585f59e3f",
+      "export_sha256": "deb0d95521b1676016391baa5a9dd46bc1f4dde272b62f662b57213585f59e3f",
+      "byte_identical": true
+    },
+    {
+      "source": "experiments/exp_001/data/fixed_data_summary.txt",
+      "export": "data/example/fixed_data_summary.txt",
+      "kind": "asset",
+      "source_sha256": "84394ef789220120d7564f014402745f9734b890d1702d925e565f4027089c53",
+      "export_sha256": "84394ef789220120d7564f014402745f9734b890d1702d925e565f4027089c53",
+      "byte_identical": true
+    },
+    {
+      "source": "experiments/exp_001/data/fixed_eta.csv",
+      "export": "data/example/fixed_eta.csv",
+      "kind": "asset",
+      "source_sha256": "6b31f5baa2c78fdc56a168ceff59a6a757d7f9029b9c6429a79aafc596da915f",
+      "export_sha256": "6b31f5baa2c78fdc56a168ceff59a6a757d7f9029b9c6429a79aafc596da915f",
+      "byte_identical": true
+    },
+    {
+      "source": "experiments/exp_001/data/fixed_ev_users.csv",
+      "export": "data/example/fixed_ev_users.csv",
+      "kind": "asset",
+      "source_sha256": "d7229e5b8c42f7b3b47eac4bbd083845d815610fbc4718cc6b6c1072ccc4d7c2",
+      "export_sha256": "d7229e5b8c42f7b3b47eac4bbd083845d815610fbc4718cc6b6c1072ccc4d7c2",
+      "byte_identical": true
+    },
+    {
+      "source": "experiments/exp_001/data/fixed_travel_time.csv",
+      "export": "data/example/fixed_travel_time.csv",
+      "kind": "asset",
+      "source_sha256": "0cc30da82a82525b380342cd362553f84ee555602b3639b7ba6cacda205908d7",
+      "export_sha256": "0cc30da82a82525b380342cd362553f84ee555602b3639b7ba6cacda205908d7",
+      "byte_identical": true
+    },
+    {
+      "source": "experiments/exp_001/data/ssg_input_data_fixed.npz",
+      "export": "data/example/ssg_input_data_fixed.npz",
+      "kind": "asset",
+      "source_sha256": "1187a2b5015f67080e7f77a1d57762b70f506ee55ea8f22fc31cb7a4dbd3d638",
+      "export_sha256": "1187a2b5015f67080e7f77a1d57762b70f506ee55ea8f22fc31cb7a4dbd3d638",
+      "byte_identical": true
+    },
+    {
+      "source": "experiments/exp_001/ssg/final_ev_choices.csv",
+      "export": "results/reference/ssg/final_ev_choices.csv",
+      "kind": "asset",
+      "source_sha256": "20a8a97ee00b279b836523b69b75cea20d3c8ccf11214a54d96bd4bcfcc99cbc",
+      "export_sha256": "20a8a97ee00b279b836523b69b75cea20d3c8ccf11214a54d96bd4bcfcc99cbc",
+      "byte_identical": true
+    },
+    {
+      "source": "experiments/exp_001/ssg/final_mp_prices.csv",
+      "export": "results/reference/ssg/final_mp_prices.csv",
+      "kind": "asset",
+      "source_sha256": "ee712ffb5665d1cdea413a463c2e242119cecd34fd0412941dc95794c282d1eb",
+      "export_sha256": "ee712ffb5665d1cdea413a463c2e242119cecd34fd0412941dc95794c282d1eb",
+      "byte_identical": true
+    },
+    {
+      "source": "experiments/exp_001/ssg/final_prices.csv",
+      "export": "results/reference/ssg/final_prices.csv",
+      "kind": "asset",
+      "source_sha256": "5282f06fae4ef2aeb637683429b03ff0eb5e60b6f8c51cec9cab386ca40b6ca8",
+      "export_sha256": "5282f06fae4ef2aeb637683429b03ff0eb5e60b6f8c51cec9cab386ca40b6ca8",
+      "byte_identical": true
+    },
+    {
+      "source": "experiments/exp_001/ssg/first_ev_choices.csv",
+      "export": "results/reference/ssg/first_ev_choices.csv",
+      "kind": "asset",
+      "source_sha256": "67a2ffd30dcc4dde6c1102cb3bd62ec7d1d7cb4c956dec6e3a128079ea2f822f",
+      "export_sha256": "67a2ffd30dcc4dde6c1102cb3bd62ec7d1d7cb4c956dec6e3a128079ea2f822f",
+      "byte_identical": true
+    },
+    {
+      "source": "experiments/exp_001/ssg/first_prices.csv",
+      "export": "results/reference/ssg/first_prices.csv",
+      "kind": "asset",
+      "source_sha256": "499e53bf6ec67932cbbcbb62ad0bee9c3c812e382981910fc0e62570fc56d5ef",
+      "export_sha256": "499e53bf6ec67932cbbcbb62ad0bee9c3c812e382981910fc0e62570fc56d5ef",
+      "byte_identical": true
+    },
+    {
+      "source": "experiments/exp_001/ssg/I_top70_list.csv",
+      "export": "results/reference/ssg/I_top70_list.csv",
+      "kind": "asset",
+      "source_sha256": "d0a7c7081abd72e1e340323ee7e4a9c4aaf3abf2545f09cc3cdc6b9be2226dc0",
+      "export_sha256": "d0a7c7081abd72e1e340323ee7e4a9c4aaf3abf2545f09cc3cdc6b9be2226dc0",
+      "byte_identical": true
+    },
+    {
+      "source": "experiments/exp_001/ssg/initial_mp_ev_choices.csv",
+      "export": "results/reference/ssg/initial_mp_ev_choices.csv",
+      "kind": "asset",
+      "source_sha256": "dd2bffe37198415b54d18aa25ef25df4143a54c157d06afea57836adefd4da0e",
+      "export_sha256": "dd2bffe37198415b54d18aa25ef25df4143a54c157d06afea57836adefd4da0e",
+      "byte_identical": true
+    },
+    {
+      "source": "experiments/exp_001/ssg/mp_pgen1_pu.csv",
+      "export": "results/reference/ssg/mp_pgen1_pu.csv",
+      "kind": "asset",
+      "source_sha256": "5b65ccffa45fb594cfb9f76212c280a6439d65c92450892234565cb443007255",
+      "export_sha256": "5b65ccffa45fb594cfb9f76212c280a6439d65c92450892234565cb443007255",
+      "byte_identical": true
+    },
+    {
+      "source": "experiments/exp_001/ssg/sp_pgen1_pu.csv",
+      "export": "results/reference/ssg/sp_pgen1_pu.csv",
+      "kind": "asset",
+      "source_sha256": "afd872acb56de99b7f74a6b41087e9c52848026b1c8fff38272a541f52f30d81",
+      "export_sha256": "afd872acb56de99b7f74a6b41087e9c52848026b1c8fff38272a541f52f30d81",
+      "byte_identical": true
+    },
+    {
+      "source": "experiments/exp_001/ssg/sp_pgen2_pu.csv",
+      "export": "results/reference/ssg/sp_pgen2_pu.csv",
+      "kind": "asset",
+      "source_sha256": "aa5630a8058d3eb7f34e7bc744ab516441d5e18deefe28a39802b3734a1e0164",
+      "export_sha256": "aa5630a8058d3eb7f34e7bc744ab516441d5e18deefe28a39802b3734a1e0164",
+      "byte_identical": true
+    },
+    {
+      "source": "experiments/exp_001/ssg/sp_v_matrix_final.csv",
+      "export": "results/reference/ssg/sp_v_matrix_final.csv",
+      "kind": "asset",
+      "source_sha256": "f178300853c14ad3a258ed068f71c5a42f21a6922a1b70440b8a9ef168507f87",
+      "export_sha256": "f178300853c14ad3a258ed068f71c5a42f21a6922a1b70440b8a9ef168507f87",
+      "byte_identical": true
+    },
+    {
+      "source": "experiments/exp_001/ssg/sp_v_matrix_initial.csv",
+      "export": "results/reference/ssg/sp_v_matrix_initial.csv",
+      "kind": "asset",
+      "source_sha256": "2f13b6b9946304b76b0527991e433166257b7741eb5580929398b0a7d328aa8c",
+      "export_sha256": "2f13b6b9946304b76b0527991e433166257b7741eb5580929398b0a7d328aa8c",
+      "byte_identical": true
+    },
+    {
+      "source": "experiments/exp_001/alnsfile/alns_iteration_history.png",
+      "export": "results/reference/alnsfile/alns_iteration_history.png",
+      "kind": "asset",
+      "source_sha256": "ff007f8d29cbab210b1fa356e04677baf759a77ebb23adf553ab0b4b531753d8",
+      "export_sha256": "ff007f8d29cbab210b1fa356e04677baf759a77ebb23adf553ab0b4b531753d8",
+      "byte_identical": true
+    },
+    {
+      "source": "experiments/exp_001/alnsfile/alns_iteration_history_gap.png",
+      "export": "results/reference/alnsfile/alns_iteration_history_gap.png",
+      "kind": "asset",
+      "source_sha256": "cfcd7c53ff4f2095d8d9d04d9b7ea865737f9fff97415fa009cc0d29e3ca07d2",
+      "export_sha256": "cfcd7c53ff4f2095d8d9d04d9b7ea865737f9fff97415fa009cc0d29e3ca07d2",
+      "byte_identical": true
+    },
+    {
+      "source": "experiments/exp_001/alnsfile/best_prices.csv",
+      "export": "results/reference/alnsfile/best_prices.csv",
+      "kind": "asset",
+      "source_sha256": "31757fef38f6d797474fb00aea1d2a9282dde3e46100f01e79c044bf818766d9",
+      "export_sha256": "31757fef38f6d797474fb00aea1d2a9282dde3e46100f01e79c044bf818766d9",
+      "byte_identical": true
+    },
+    {
+      "source": "experiments/exp_001/alnsfile/final_ev_choices.csv",
+      "export": "results/reference/alnsfile/final_ev_choices.csv",
+      "kind": "asset",
+      "source_sha256": "1aab4d051026d1dc7e8ee370006785d07b7c98334a49cbc9b30ebacdab4af1c2",
+      "export_sha256": "1aab4d051026d1dc7e8ee370006785d07b7c98334a49cbc9b30ebacdab4af1c2",
+      "byte_identical": true
+    },
+    {
+      "source": "experiments/exp_001/alnsfile/first_ev_choices.csv",
+      "export": "results/reference/alnsfile/first_ev_choices.csv",
+      "kind": "asset",
+      "source_sha256": "230d40f8fea62b40589479f88cd5a1df56e03f77ebb2350ca9ca39b951767302",
+      "export_sha256": "230d40f8fea62b40589479f88cd5a1df56e03f77ebb2350ca9ca39b951767302",
+      "byte_identical": true
+    },
+    {
+      "source": "experiments/exp_001/alnsfile/initial_mp_ev_choices.csv",
+      "export": "results/reference/alnsfile/initial_mp_ev_choices.csv",
+      "kind": "asset",
+      "source_sha256": "dd2bffe37198415b54d18aa25ef25df4143a54c157d06afea57836adefd4da0e",
+      "export_sha256": "dd2bffe37198415b54d18aa25ef25df4143a54c157d06afea57836adefd4da0e",
+      "byte_identical": true
+    },
+    {
+      "source": "experiments/exp_001/figures/fig5_net_load_profiles.csv",
+      "export": "results/reference/figures/fig5_net_load_profiles.csv",
+      "kind": "asset",
+      "source_sha256": "8f20448aa30850f2744d19086391ba8f7f917eea7921d50fc2ef0ca9b437db7d",
+      "export_sha256": "8f20448aa30850f2744d19086391ba8f7f917eea7921d50fc2ef0ca9b437db7d",
+      "byte_identical": true
+    },
+    {
+      "source": "experiments/exp_001/figures/fig8_net_load_profiles.csv",
+      "export": "results/reference/figures/fig8_net_load_profiles.csv",
+      "kind": "asset",
+      "source_sha256": "035e9391626d750cf905312290b936b0279b5ce4da240a17374805dc1595db08",
+      "export_sha256": "035e9391626d750cf905312290b936b0279b5ce4da240a17374805dc1595db08",
+      "byte_identical": true
+    }
+  ]
+}

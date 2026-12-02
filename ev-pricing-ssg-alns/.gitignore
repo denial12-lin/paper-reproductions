@@ -1,0 +1,30 @@
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Runtime outputs and local verification records
+/outputs/
+/local_audit/
+*.log
+*.ilp
+*.lp
+*.mps
+
+# Credentials and local machine configuration
+*.lic
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local project documentation
+/docs/alns.md
+/docs/organization.md

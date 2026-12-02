@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "使用本项目的代码、算法实现或实验结果时，必须引用本项目并注明作者苏云帆及项目来源。GitHub 仓库链接将在确定后补充。"
+type: software
+title: "EV Pricing: SSG and ALNS"
+authors:
+  - family-names: "苏"
+    given-names: "云帆"
+    affiliation: "大连理工大学交通运输系"
