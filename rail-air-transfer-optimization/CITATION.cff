@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "使用本项目代码、算法实现或实验结果时，须引用本项目并注明作者苏云帆及项目来源。"
+type: software
+title: "MIBR：航班时刻调整与铁空换乘旅客分配"
+authors:
+  - family-names: "苏"
+    given-names: "云帆"
+repository-code: "https://github.com/denial12-lin/paper-reproductions"

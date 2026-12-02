@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "source_project": "MIBR",
+  "scope": "File organization with an authorized MOEA/D decomposition-interface fix in variants/newmopso.py; the other 19 copied files are byte-identical.",
+  "main_entries": {
+    "NSGA-II": "run_nsga2.py",
+    "MOPSO": "run_mopso.py"
+  },
+  "copied_files": [
+    {
+      "source": "fastnsga2.py",
+      "export": "run_nsga2.py",
+      "kind": "python",
+      "source_sha256": "ab0e9e10de728ccb90ea05c5bc75b08973ed7fdd255897fd57ea84cd4bcd6651",
+      "export_sha256": "ab0e9e10de728ccb90ea05c5bc75b08973ed7fdd255897fd57ea84cd4bcd6651",
+      "byte_identical": true,
+      "import_changes": [],
+      "encoding": "utf-8",
+      "bom": false,
+      "newline": "CRLF"
+    },
+    {
+      "source": "functionmopso.py",
+      "export": "run_mopso.py",
+      "kind": "python",
+      "source_sha256": "8378f333c9a358099528f6684c8c92fb32a3275799ce629417d5117a1b00a4d9",
+      "export_sha256": "8378f333c9a358099528f6684c8c92fb32a3275799ce629417d5117a1b00a4d9",
+      "byte_identical": true,
+      "import_changes": [],
+      "encoding": "utf-8",
+      "bom": false,
+      "newline": "CRLF"
+    },
+    {
+      "source": "distribution.py",
+      "export": "distribution.py",
+      "kind": "python",
+      "source_sha256": "9ae9283742c209e2b1d851c8a06420203c0f27775f97e4528d0ccda370c6a22b",
+      "export_sha256": "9ae9283742c209e2b1d851c8a06420203c0f27775f97e4528d0ccda370c6a22b",
+      "byte_identical": true,
+      "import_changes": [],
+      "encoding": "utf-8",
+      "bom": false,
+      "newline": "CRLF"
+    },
+    {
+      "source": "all_data.py",
+      "export": "all_data.py",
+      "kind": "python",
+      "source_sha256": "4f72ae6a955eb3f127420963e4ac610a00cb04ff96a0a7e620c83254a850246b",
+      "export_sha256": "4f72ae6a955eb3f127420963e4ac610a00cb04ff96a0a7e620c83254a850246b",
+      "byte_identical": true,
+      "import_changes": [],
+      "encoding": "utf-8",
+      "bom": false,
+      "newline": "CRLF"
+    },
+    {
+      "source": "functionnsga2.py",
+      "export": "variants/functionnsga2.py",
+      "kind": "python",
+      "source_sha256": "c557d3b11a97b54129623628d2d5e12a82c1913c58049a03202c0fe3f6fd40ed",
+      "export_sha256": "c557d3b11a97b54129623628d2d5e12a82c1913c58049a03202c0fe3f6fd40ed",
+      "byte_identical": true,
+      "import_changes": [],
+      "encoding": "utf-8",
+      "bom": false,
+      "newline": "CRLF"
+    },
+    {
+      "source": "newnsga2.py",
+      "export": "variants/newnsga2.py",
+      "kind": "python",
+      "source_sha256": "dac2dd8db35e62b767076d1a0ef199dfdc0c5f71651bb7f922e1b4d812f4da76",
+      "export_sha256": "dac2dd8db35e62b767076d1a0ef199dfdc0c5f71651bb7f922e1b4d812f4da76",
+      "byte_identical": true,
+      "import_changes": [],
+      "encoding": "utf-8",
+      "bom": false,
+      "newline": "CRLF"
+    },
+    {
+      "source": "pynsga2.py",
+      "export": "variants/pynsga2.py",
+      "kind": "python",
+      "source_sha256": "3a4ef96f959a7e4071059725a7e39ffc73a104d6c3b8b99e758cb093e14c4d2a",
+      "export_sha256": "3a4ef96f959a7e4071059725a7e39ffc73a104d6c3b8b99e758cb093e14c4d2a",
+      "byte_identical": true,
+      "import_changes": [],
+      "encoding": "utf-8",
+      "bom": false,
+      "newline": "CRLF"
+    },
+    {
+      "source": "newmopso.py",
+      "export": "variants/newmopso.py",
+      "kind": "python",
+      "source_sha256": "9bff0541982976e6799c0ce1f045ed16726fe3e133946781c906f6d9d0c2e986",
+      "export_sha256": "7f475d4770177afc21a017f937895e632c8da7f4e795de8799e66a4989e7fb64",
+      "byte_identical": false,
+      "import_changes": [
+        {
+          "before": "from pymoo.algorithms.moo.moead import MOEAD",
+          "after": "from pymoo.algorithms.moo.moead import MOEAD\r\nfrom pymoo.decomposition.tchebicheff import Tchebicheff",
+          "count": 1
+        }
+      ],
+      "encoding": "utf-8",
+      "bom": false,
+      "newline": "CRLF",
+      "code_changes": [
+        {
+          "before": "        decomposition=\"tchebicheff\",  # 分解方法: \"tchebicheff\", \"weighted\", \"pbi\"",
+          "after": "        decomposition=Tchebicheff(),  # 切比雪夫分解对象",
+          "count": 1,
+          "reason": "MOEA/D expects a decomposition object implementing do(), not a method-name string."
+        }
+      ]
+    },
+    {
+      "source": "成都东换乘旅客数量矩阵.xlsx",
+      "export": "成都东换乘旅客数量矩阵.xlsx",
+      "kind": "asset",
+      "source_sha256": "50a65774ddd0b8d5ca18140bc49a092a30405c74269c21325d4ff681234ddbf0",
+      "export_sha256": "50a65774ddd0b8d5ca18140bc49a092a30405c74269c21325d4ff681234ddbf0",
+      "byte_identical": true
+    },
+    {
+      "source": "双流换乘旅客数量矩阵.xlsx",
+      "export": "双流换乘旅客数量矩阵.xlsx",
+      "kind": "asset",
+      "source_sha256": "5c40caecc4e9e14ea29b27c95402a8d5ef56b9999f4d1b04a804a2738a2442c0",
+      "export_sha256": "5c40caecc4e9e14ea29b27c95402a8d5ef56b9999f4d1b04a804a2738a2442c0",
+      "byte_identical": true
+    },
+    {
+      "source": "天府机场站换乘旅客数量矩阵.xlsx",
+      "export": "天府机场站换乘旅客数量矩阵.xlsx",
+      "kind": "asset",
+      "source_sha256": "271b6caec8c89cfd6419779bc74162cc6735becaad8875c61082a9309895b5b0",
+      "export_sha256": "271b6caec8c89cfd6419779bc74162cc6735becaad8875c61082a9309895b5b0",
+      "byte_identical": true
+    },
+    {
+      "source": "合并后的映射表.xlsx",
+      "export": "合并后的映射表.xlsx",
+      "kind": "asset",
+      "source_sha256": "224b651d7e8a42e6c3d294d847c827d09c1fa634704d02608770e7170fe259c5",
+      "export_sha256": "224b651d7e8a42e6c3d294d847c827d09c1fa634704d02608770e7170fe259c5",
+      "byte_identical": true
+    },
+    {
+      "source": "output_1.csv",
+      "export": "results/reference/output_1.csv",
+      "kind": "asset",
+      "source_sha256": "0c7369c68439d81a2aab56a0fe2cea1791afa1ce9a2ac5390c152b935a93a564",
+      "export_sha256": "0c7369c68439d81a2aab56a0fe2cea1791afa1ce9a2ac5390c152b935a93a564",
+      "byte_identical": true
+    },
+    {
+      "source": "output_2.csv",
+      "export": "results/reference/output_2.csv",
+      "kind": "asset",
+      "source_sha256": "9b78a10f4a9c5d65c03b647e01e90ababc6a2f34770eb7df33c844bee1fa79d1",
+      "export_sha256": "9b78a10f4a9c5d65c03b647e01e90ababc6a2f34770eb7df33c844bee1fa79d1",
+      "byte_identical": true
+    },
+    {
+      "source": "output_3.csv",
+      "export": "results/reference/output_3.csv",
+      "kind": "asset",
+      "source_sha256": "aab0056d88015aa29d7c039396c672ee8cd88af0d472cdcb48963fea7c326ece",
+      "export_sha256": "aab0056d88015aa29d7c039396c672ee8cd88af0d472cdcb48963fea7c326ece",
+      "byte_identical": true
+    },
+    {
+      "source": "output_4.csv",
+      "export": "results/reference/output_4.csv",
+      "kind": "asset",
+      "source_sha256": "fdcd422fdbeac8eaeafa138e930939b6559732d98dba1365a8bc8395f5c4cc07",
+      "export_sha256": "fdcd422fdbeac8eaeafa138e930939b6559732d98dba1365a8bc8395f5c4cc07",
+      "byte_identical": true
+    },
+    {
+      "source": "output_5.csv",
+      "export": "results/reference/output_5.csv",
+      "kind": "asset",
+      "source_sha256": "9d278374f2b5ac21c347f68ff58247a4b4230fc8e0ce2bbaf1da6f3d53b0eaf7",
+      "export_sha256": "9d278374f2b5ac21c347f68ff58247a4b4230fc8e0ce2bbaf1da6f3d53b0eaf7",
+      "byte_identical": true
+    },
+    {
+      "source": "output_6.csv",
+      "export": "results/reference/output_6.csv",
+      "kind": "asset",
+      "source_sha256": "7b3c721912338252d81a65b40ba0929e883f1023f220ce53bba74b7eb6bb4adb",
+      "export_sha256": "7b3c721912338252d81a65b40ba0929e883f1023f220ce53bba74b7eb6bb4adb",
+      "byte_identical": true
+    },
+    {
+      "source": "output_7.csv",
+      "export": "results/reference/output_7.csv",
+      "kind": "asset",
+      "source_sha256": "f94a4c9c252a0cffc290a6f9b2121229c50834478a63a89798dc970e44fbb797",
+      "export_sha256": "f94a4c9c252a0cffc290a6f9b2121229c50834478a63a89798dc970e44fbb797",
+      "byte_identical": true
+    },
+    {
+      "source": "output_8.csv",
+      "export": "results/reference/output_8.csv",
+      "kind": "asset",
+      "source_sha256": "b426db4791686b68015f56e0f173c7638b68962e5b23d84328374dceb18e8c4c",
+      "export_sha256": "b426db4791686b68015f56e0f173c7638b68962e5b23d84328374dceb18e8c4c",
+      "byte_identical": true
+    }
+  ],
+  "kept_only_in_original": [
+    {
+      "path": "数学模型.docx",
+      "reason": "Research document retained in original directory."
+    },
+    {
+      "path": "invaliable.py",
+      "reason": "Historical data/solution scratch file retained in original directory."
+    },
+    {
+      "path": "test.py",
+      "reason": "Small assignment-model experiment retained in original directory."
+    },
+    {
+      "path": "try.py",
+      "reason": "Dependency inspection script retained in original directory."
+    },
+    {
+      "path": "__pycache__/",
+      "reason": "Generated cache retained in original directory."
+    }
+  ],
+  "new_public_files": [
+    ".gitattributes",
+    ".gitignore",
+    "CITATION.cff",
+    "README.md",
+    "docs/file_manifest.json",
+    "requirements.txt",
+    "variants/README.md",
+    "variants/__init__.py",
+    "variants/requirements.txt"
+  ],
+  "git_byte_preservation": ".gitattributes marks copied Python, CSV and XLSX files as -text to prevent newline conversion."
+}

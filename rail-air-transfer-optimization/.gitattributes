@@ -1,0 +1,12 @@
+# Preserve copied source, input and historical-result bytes during Git checkout/add.
+*.py -text
+*.csv -text
+*.xlsx -text
+
+# New documentation and configuration use UTF-8 with LF newlines.
+*.md text eol=lf
+*.txt text eol=lf
+*.cff text eol=lf
+*.json text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf

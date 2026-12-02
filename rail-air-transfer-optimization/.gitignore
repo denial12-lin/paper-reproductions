@@ -1,0 +1,31 @@
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Root-level runtime outputs; preserve results/reference/*.csv
+/output_*.csv
+/mopso_solution_*.csv
+/outputs/
+/local_audit/
+*.log
+*.lp
+*.ilp
+*.mps
+*.sol
+
+# Local machine settings and credentials
+.idea/
+.vscode/
+.env
+.env.*
+*.lic
+*.pem
+*.key
+.DS_Store
+Thumbs.db
